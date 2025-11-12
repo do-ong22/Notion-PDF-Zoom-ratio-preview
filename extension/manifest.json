@@ -1,0 +1,20 @@
+{
+  "manifest_version": 3,
+  "name": "Notion PDF Optimizer",
+  "version": "0.1.0",
+  "description": "노션 페이지를 여러 확대 비율로 PDF 생성하고 미리보기",
+  "permissions": [
+    "activeTab",
+    "storage",
+    "tabs"
+  ],
+  "action": {
+    "default_popup": "popup.html"
+  },
+  "web_accessible_resources": [
+    {
+      "resources": ["compare.html", "compare.css", "compare.js"],
+      "matches": ["<all_urls>"]
+    }
+  ]
+}

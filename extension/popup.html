@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Notion PDF Optimizer</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Notion PDF Optimizer</h1>
+      <p class="subtitle">여러 확대 비율로 PDF 미리보기</p>
+
+      <div class="section">
+        <label for="pageUrl">노션 페이지 URL:</label>
+        <input type="text" id="pageUrl" placeholder="https://notion.so/..." />
+        <button id="detectUrl" class="btn-secondary">현재 페이지 감지</button>
+      </div>
+
+      <div class="section">
+        <label>확대 비율 입력 (3개):</label>
+        <div class="scales">
+          <div class="scale-input">
+            <input
+              type="number"
+              class="scale-value"
+              min="50"
+              max="200"
+              value="70"
+              step="5"
+            />
+            <span>%</span>
+          </div>
+          <div class="scale-input">
+            <input
+              type="number"
+              class="scale-value"
+              min="50"
+              max="200"
+              value="90"
+              step="5"
+            />
+            <span>%</span>
+          </div>
+          <div class="scale-input">
+            <input
+              type="number"
+              class="scale-value"
+              min="50"
+              max="200"
+              value="110"
+              step="5"
+            />
+            <span>%</span>
+          </div>
+        </div>
+      </div>
+
+      <button id="generatePdf" class="btn-primary">PDF 미리보기</button>
+
+      <div id="status" class="status"></div>
+
+      <div id="results" class="results"></div>
+    </div>
+
+    <script src="popup.js"></script>
+  </body>
+</html>

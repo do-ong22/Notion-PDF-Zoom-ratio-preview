@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PDF 비교 - Notion PDF Optimizer</title>
+  <link rel="stylesheet" href="compare.css">
+</head>
+<body>
+  <div class="header">
+    <h1>PDF 비교</h1>
+    <p class="subtitle">여러 확대 비율로 생성된 PDF를 나란히 비교하세요</p>
+  </div>
+
+  <div id="loading" class="loading">
+    <div class="spinner"></div>
+    <p>PDF를 불러오는 중...</p>
+  </div>
+
+  <div id="container" class="container" style="display: none;">
+    <div id="pdfGrid" class="pdf-grid"></div>
+  </div>
+
+  <script src="compare.js"></script>
+</body>
+</html>
