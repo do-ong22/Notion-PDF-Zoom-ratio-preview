@@ -1,5 +1,10 @@
 # Notion PDF Optimizer
 
+<img width="399" height="369" alt="image" src="https://github.com/user-attachments/assets/4b9cb53a-7141-4489-a078-7ebc83e519f5" />
+
+<img width="1438" height="809" alt="image" src="https://github.com/user-attachments/assets/328301e0-aa0b-44d3-8468-422b6a77057d" />
+
+
 노션 페이지를 여러 확대 비율로 PDF 생성하여 최적의 페이지 레이아웃을 찾을 수 있는 도구입니다.
 
 ## 문제
